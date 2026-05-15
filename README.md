@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # realtime-dashboard
 
 This template should help get you started developing with Vue 3 in Vite.
@@ -46,3 +47,6 @@ npm run build
 ```sh
 npm run lint
 ```
+=======
+# RealTimeChatApp
+>>>>>>> 8dddd381f42dca9287979ce2a5edff0268cbafff
